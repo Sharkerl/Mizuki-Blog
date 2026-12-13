@@ -467,7 +467,7 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "assets/images/Freiren_head.webp", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
+	avatar: "assets/images/Profile_20261213.jpg", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
 	name: "Sharkerl",
 	bio: "大千世界, 去看看吧!",
 	typewriter: {
@@ -574,8 +574,8 @@ export const shareConfig: ShareConfig = {
 };
 
 export const announcementConfig: AnnouncementConfig = {
-	title: "网页公开说明", // 公告标题，填空使用i18n字符串Key.announcement
-	content: "隐藏了许多文章和日记, 并隐藏了一些页面", // 公告内容
+	title: "公告", // 公告标题，填空使用i18n字符串Key.announcement
+	content: "嘻嘻", // 公告内容
 	closable: false, // 允许用户关闭公告
 	link: {
 		enable: false, // 启用链接
