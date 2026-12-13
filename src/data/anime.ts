@@ -20,7 +20,7 @@ const localAnimeList: AnimeItem[] = [
 	{
 		title: "葬送的芙莉莲-S1",
 		status: "completed",
-		rating: 9.8,
+		rating: 9.9,
 		cover: "/assets/anime/Frieren-Season1-Post.webp",
 		description:
 			"勇者小队的旅途结束了，但精灵魔法使芙莉莲的冒险旅途仍在继续",
@@ -38,7 +38,7 @@ const localAnimeList: AnimeItem[] = [
 	{
 		title: "葬送的芙莉莲-S2",
 		status: "watching",
-		rating: 9.6,
+		rating: 9.9,
 		cover: "/assets/anime/Season_2_key_visual_2.webp",
 		description: "芙莉莲一行人继续着他们的旅途",
 		episodes: "10 episodes", // 剧集
@@ -54,7 +54,7 @@ const localAnimeList: AnimeItem[] = [
 	{
 		title: "孤独摇滚!-S1",
 		status: "completed",
-		rating: 9.7,
+		rating: 9.9,
 		cover: "/assets/anime/21_Anime_Main_Key_Visual.webp",
 		description: "一起来摇滚吧！",
 		episodes: "12 episodes", // 剧集
@@ -70,7 +70,7 @@ const localAnimeList: AnimeItem[] = [
 	{
 		title: "紫罗兰永恒花园",
 		status: "watching",
-		rating: 9.7,
+		rating: 9.9,
 		cover: "/assets/anime/Voilet_Post.webp",
 		description: "春季已经来临, 少佐的季节什么时候到来呢?",
 		episodes: "14 episodes", // 剧集
@@ -82,6 +82,22 @@ const localAnimeList: AnimeItem[] = [
 		totalEpisodes: 14,
 		startDate: "2018-01",
 		endDate: "2018-04",
+	},
+	{
+		title: "声之形",
+		status: "completed",
+		rating: 9.9,
+		cover: "/assets/anime/Silence_of_Voice.webp",
+		description: "声之形, 相遇, 改变.",
+		episodes: "1 episodes", // 剧集
+		year: "2016",
+		genre: ["Animate", "Voice"],
+		studio: "TyoAni",
+		link: "https://www.bilibili.com/bangumi/play/ep118317?theme=movie",
+		progress: 1,
+		totalEpisodes: 1,
+		startDate: "2016-09",
+		endDate: "2016-09",
 	},
 	{
 		title: "铃芽之旅",
@@ -310,7 +326,7 @@ const localAnimeList: AnimeItem[] = [
 	{
 		title: "Re:从零开始的异世界生活 新编集版",
 		status: "completed",
-		rating: 9.6,
+		rating: 9.9,
 		cover: "/assets/anime/Re0-S1.webp",
 		description:
 			"从零开始的拯救与成长之路, 菜月昴与她们的相遇, 昴是大家的英雄啊.",

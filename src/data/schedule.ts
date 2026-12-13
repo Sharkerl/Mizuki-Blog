@@ -29,4 +29,10 @@ export const scheduleData: ScheduleItem[] = [
 		endDate: "2026-08-26",
 		category: "学习",
 	},
+	{
+		title: "11公里步行",
+		date: "2026-11-21",
+		endDate: "2026-11-21",
+		category: "活动",
+	},
 ];
