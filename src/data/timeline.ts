@@ -35,7 +35,7 @@ export const timelineData: TimelineItem[] = [
 		achievements: [
 			'Completed first "Hello World" program',
 			"Learned basic loops and conditional statements",
-			"Developed interest in programming",
+			"Developed interest in ComputerScience and Anime",
 		],
 		icon: "material-symbols:school",
 		color: "#7C3AED",
